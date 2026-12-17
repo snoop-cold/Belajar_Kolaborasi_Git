@@ -1,3 +1,3 @@
-# Belajar_Kolaborasi_Git
-
-Ainun
+# Belajar Kolaborasi Git
+Nama: Hasan Fathul Huda
+Alamat: New York city
