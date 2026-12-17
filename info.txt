@@ -1,0 +1,2 @@
+Teks dari branch master
+Teks dari branch fitur-konflik
